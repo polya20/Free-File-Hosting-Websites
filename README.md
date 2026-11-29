@@ -35,3 +35,4 @@
 * [Wikisend](https://wikisend.com/)
 * [UFile](https://ufile.io/)
 * [KrakenFiles](https://krakenfiles.com/)
+* [file.cafe](https://file.cafe/)
